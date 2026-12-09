@@ -1,0 +1,39 @@
+{
+  "name": "veristack-document-liveness-api-javascript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Document liveness API examples for Node.js: detect printed copies, screen replays and swapped portraits in ID document photos with the Veristack API",
+  "keywords": [
+    "document-liveness",
+    "document-verification",
+    "id-verification",
+    "fraud-detection",
+    "tamper-detection",
+    "kyc",
+    "identity-verification",
+    "veristack",
+    "javascript",
+    "nodejs",
+    "api-client"
+  ],
+  "homepage": "https://veristack.id/apis/document-liveness",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/veristack-ai/document-liveness-api-javascript.git"
+  },
+  "bugs": {
+    "url": "https://github.com/veristack-ai/document-liveness-api-javascript/issues"
+  },
+  "license": "MIT",
+  "author": "Veristack (https://veristack.id)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "liveness": "node examples/liveness.js",
+    "gate": "node examples/gate.js",
+    "base64": "node examples/base64.js",
+    "web": "node web/server.js"
+  }
+}
