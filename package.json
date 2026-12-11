@@ -19,10 +19,10 @@
   "homepage": "https://veristack.id/apis/document-liveness",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/veristack-ai/document-liveness-api-javascript.git"
+    "url": "git+https://github.com/veristack-id/document-liveness-api-javascript.git"
   },
   "bugs": {
-    "url": "https://github.com/veristack-ai/document-liveness-api-javascript/issues"
+    "url": "https://github.com/veristack-id/document-liveness-api-javascript/issues"
   },
   "license": "MIT",
   "author": "Veristack (https://veristack.id)",
